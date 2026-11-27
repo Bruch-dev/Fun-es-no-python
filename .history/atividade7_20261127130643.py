@@ -1,0 +1,4 @@
+def geb(d):
+
+sex = 
+
